@@ -1,0 +1,8 @@
+# Pack apprenants — « Environnements informatiques et green IT »
+# Ce dossier ne contient que ce qui est distribué aux apprenants.
+# Les corrigés, le QCM, les diaporamas et la production restent dans le
+# dépôt du cours formateur : environnements-informatiques-green-it/
+
+# Sorties de production locales (PDF générés par la chaîne TrainerHub)
+dist/
+tmp/
