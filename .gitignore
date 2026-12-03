@@ -3,6 +3,7 @@
 # Les corrigés, le QCM, les diaporamas et la production restent dans le
 # dépôt du cours formateur : environnements-informatiques-green-it/
 
-# Sorties de production locales (PDF générés par la chaîne TrainerHub)
-dist/
+# PDF livrables — VERSIONNÉS depuis le 03/12/2026, conformément à la décision
+# de Valentin du 02/12/2026 (« on les versionne »). Le pack est ce que les
+# apprenants reçoivent : ses PDF font partie du livrable.
 tmp/
